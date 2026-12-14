@@ -48,7 +48,7 @@
 App 设置 → 检查更新，填入一个 version.json 的网址。格式：
 
 ```json
-{"versionCode": 46, "versionName": "2.39", "notes": "更新说明", "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.39/历小桑的工具箱-通用版.apk"}
+{"versionCode": 48, "versionName": "2.41", "notes": "更新说明", "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.41/lxs-toolbox.apk"}
 ```
 
 把 version.json 放到自己的 GitHub 仓库，链接用 raw 地址：

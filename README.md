@@ -6,6 +6,8 @@
 
 ![四季植物绘](showcase-seasons.png)
 
+![功能展示](showcase-features.png)
+
 ## 功能
 
 ### 课表

@@ -1,4 +1,4 @@
-# 历小桑的工具箱
+# 候的工具箱
 
 ![图标](icon-512.png)
 
@@ -45,7 +45,14 @@
 
 ## 检查更新配置
 
-App 设置 → 检查更新，填入一个 version.json 的网址。格式示例见仓库内 version.json。把 version.json 放到自己的 GitHub 仓库，链接用 raw 地址：https://raw.githubusercontent.com/haohaozhankai/lxs-toolbox/main/version.json
+App 设置 → 检查更新，填入一个 version.json 的网址。格式：
+
+```json
+{"versionCode": 46, "versionName": "2.39", "notes": "更新说明", "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.39/历小桑的工具箱-通用版.apk"}
+```
+
+把 version.json 放到自己的 GitHub 仓库，链接用 raw 地址：
+`https://raw.githubusercontent.com/haohaozhankai/lxs-toolbox/main/version.json`
 
 ## 隐私
 
@@ -59,9 +66,10 @@ Android 7.0（API 24）及以上。
 
 本项目采用 [PolyForm Noncommercial License 1.0.0](LICENSE)：可以自由使用、修改、再发布改版，但**不允许商用**。
 
+
 ---
 
-# Li Xiaosang's Toolbox （历小桑的工具箱）
+# Hou's Toolbox （候的工具箱）
 
 An Android toolbox for university students: class timetable, weather, to-do list, and countdown days in one app. No server, no account — all data stays on your phone.
 

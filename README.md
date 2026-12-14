@@ -35,13 +35,16 @@
 ![倒数日演示](demo-countdown-v3.png)
 - 纪念日、生日、考试倒计时，支持农历
 - 提前几天、提醒几次、每次几点，都可自定义
+- 截图识别导入：把原来倒数日 App 的截图发给任意 AI，粘贴识别码即可批量导入，农历生日也认
 
 ### 其他
 - 四季植物绘分隔：春玉兰、夏荷塘、秋银杏枫、冬雪梅
-- 模块顺序可拖动调整
+- 长按底部功能栏（课表/天气/待办/倒数日）任意一项不放、上下拖动，即可调整四个模块的顺序
 - 备份码导出/导入，换手机不丢数据
-- 检查更新：填入自己的更新源链接即可联网自更新
 - 返回手势：先关弹窗、再回顶部、连滑两次退到后台，状态不丢
+- 提醒自检：设置里一眼看到下一条提醒几点响、精确闹钟与电池豁免是否开启，提醒不准先查这里
+- 数据备份：导出/导入备份码，换手机、重装时恢复全部数据
+- 检查更新：设置里一键检查，当前版本一目了然，有新版直接跳转下载
 
 ## 安装
 
@@ -50,17 +53,6 @@
 首次使用建议：
 1. 打开 App，在课表页粘贴你的教务日历链接，或用识别码导入课表
 2. 设置里打开「精确闹钟」权限，电池设为不限制（华为手机在应用启动管理里改手动管理、三个开关全开），提醒才准点
-
-## 检查更新配置
-
-App 设置 → 检查更新，填入一个 version.json 的网址。格式：
-
-```json
-{"versionCode": 48, "versionName": "2.41", "notes": "更新说明", "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.41/lxs-toolbox.apk"}
-```
-
-把 version.json 放到自己的 GitHub 仓库，链接用 raw 地址：
-`https://raw.githubusercontent.com/haohaozhankai/lxs-toolbox/main/version.json`
 
 ## 隐私
 
@@ -88,6 +80,11 @@ An Android toolbox for university students: class timetable, weather, to-do list
 - **To-do**: add, check, delete, drag to reorder, reminders precise to the second
 - **Countdown**: anniversaries, birthdays, exams, lunar calendar support, customizable advance reminders
 - **More**: four-seasons botanical dividers (magnolia, lotus, ginkgo, plum), drag-to-reorder modules, backup code export/import, in-app update check with your own update source, back-gesture navigation
+- Long-press the bottom tab bar (Timetable / Weather / To-do / Countdown) and drag to reorder the four modules
+- Reminder self-check: see when the next reminder fires and whether exact-alarm / battery exemptions are on
+- Backup code export/import to restore everything on a new phone
+- One-tap update check with built-in update source
+- Countdown screenshot import: send a screenshot of your old countdown app to any AI and paste the code to import in bulk, lunar birthdays included
 
 ## Install
 

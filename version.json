@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "2.44",
-  "notes": "修复倒数日截图识别导入按钮无反应",
-  "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.44/lxs-toolbox.apk"
+  "versionCode": 52,
+  "versionName": "2.45",
+  "notes": "四季分隔栏换新图，圆弧边角",
+  "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.45/lxs-toolbox.apk"
 }

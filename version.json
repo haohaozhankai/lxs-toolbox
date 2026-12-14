@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "2.41",
-  "notes": "App 更名为「候的工具箱」：课表、天气、待办、倒数日",
-  "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.41/lxs-toolbox.apk"
+  "versionCode": 49,
+  "versionName": "2.42",
+  "notes": "修复打开白屏久、检查更新简化为一键",
+  "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.42/lxs-toolbox.apk"
 }

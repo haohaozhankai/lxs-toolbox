@@ -10,7 +10,7 @@
 
 ### 课表
 
-![课表演示](demo-schedule-v5.png)
+![课表演示](demo-schedule-v6.png)
 - 粘贴教务系统日历链接，自动拉取最新课表；也可以用识别码导入课表
 - 按日查看，左右翻页看前后日期，断网可看已缓存的课表
 - 周课表视图：第 1–10 节 × 周一到周日，每门课固定颜色，可换背景图（相册选图、调模糊、内置多套素雅背景）
@@ -45,6 +45,8 @@
 - 提醒自检：设置里一眼看到下一条提醒几点响、精确闹钟与电池豁免是否开启，提醒不准先查这里
 - 数据备份：导出/导入备份码，换手机、重装时恢复全部数据
 - 检查更新：设置里一键检查，当前版本一目了然，有新版直接跳转下载
+- 新手教程：第一次打开自动按课表、天气、待办、倒数日、设置顺序介绍全部功能，设置里可重看
+- 课表设置在课表右上角，课表背景在课表设置里
 
 ## 安装
 
@@ -85,6 +87,7 @@ An Android toolbox for university students: class timetable, weather, to-do list
 - Backup code export/import to restore everything on a new phone
 - One-tap update check with built-in update source
 - Countdown screenshot import: send a screenshot of your old countdown app to any AI and paste the code to import in bulk, lunar birthdays included
+- Beginner tutorial on first launch, walking through timetable, weather, to-do, countdown and settings; replayable from settings
 
 ## Install
 

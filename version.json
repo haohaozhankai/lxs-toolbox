@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "2.47",
-  "notes": "新增新手教程；课表设置挪到课表右上角，课表背景并入课表设置",
-  "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.47/lxs-toolbox.apk"
+  "versionCode": 55,
+  "versionName": "2.48",
+  "notes": "日课表顺序不变，正在上/马上上的课原地变蓝显示倒计时",
+  "apkUrl": "https://github.com/haohaozhankai/lxs-toolbox/releases/download/v2.48/lxs-toolbox.apk"
 }
